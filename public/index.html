@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>期末專案 - 全端 SPA</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 24px; }
+        header { display: flex; justify-content: space-between; align-items: center; }
+        section { margin-top: 24px; }
+        form { margin-bottom: 16px; }
+        input, button { padding: 8px; font-size: 1rem; }
+        .hidden { display: none; }
+        ul { padding-left: 1.25rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>訂單管理 SPA</h1>
+        <button id="logoutBtn" class="hidden">登出</button>
+    </header>
+
+    <section id="authSection">
+        <h2>登入 / 註冊</h2>
+        <form id="loginForm">
+            <input type="text" id="loginUsername" placeholder="使用者名稱" required />
+            <input type="password" id="loginPassword" placeholder="密碼" required />
+            <button type="submit">登入</button>
+        </form>
+
+        <form id="registerForm">
+            <input type="text" id="registerUsername" placeholder="使用者名稱" required />
+            <input type="password" id="registerPassword" placeholder="密碼" required />
+            <button type="submit">註冊</button>
+        </form>
+    </section>
+
+    <section id="appSection" class="hidden">
+        <h2>我的訂單</h2>
+        <form id="addOrderForm">
+            <input type="text" id="itemName" placeholder="商品名稱" required />
+            <input type="number" id="price" placeholder="價格" required />
+            <button type="submit">新增訂單</button>
+        </form>
+        <ul id="orderList"></ul>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
